@@ -149,7 +149,7 @@ jeu de base complet (2–5 joueurs, solo sur un écran avec IA, 1 adversaire par
 **Questions ouvertes (aucune règle changée sans l'accord de l'auteur) :**
 - Équilibrage de l'extension (IA, 3 joueurs) : Ajax ≈ 55–60 % de victoires, Ulysse et Ménélas ≈ 16–22 %. L'auteur ne veut pas affaiblir Ajax ; il a seulement fait régler l'IA. Simulation « pouvoirs d'Ulysse et Ménélas gratuits » (800 parties, copie à part, non appliquée) : Ajax 38 %, Ménélas 46 %, Ulysse 37 %, Achille 24 %, Diomède 22 %. Piste proposée, non testée : Ménélas avec 1 choix gratuit par tour puis 1 or.
 - Les Épreuves « × Gloire » restent les plus liées à la victoire (≈ +19 pt) malgré le contre-draft de l'IA ; c'est une force réelle de ces cartes, pas un défaut de l'IA.
-- Visuels Troie retravaillés automatiquement (`src/troy_style.py`) : l'auteur n'a pas encore donné son avis sur le résultat.
+- Visuels Troie (8 décembre) : 4 Épreuves remplacées par les illustrations officielles, découpées dans une image promotionnelle (Jugement de Pâris, Duel avec Hector, Fleuve Scamandre, Cheval de Troie ; parties cachées complétées par inpainting, le Cheval par l'illustration du booster). Icône Cheval rouge officielle sur les 24 faces et `g_TROY`, icônes de retournement officielles sur les rectos des 5 Héros. Les 8 autres Épreuves gardent les illustrations provisoires de `src/troy_style.py`, en attendant les visuels officiels. Scripts : `src/troy_official.py`, `src/troy_masks.py` (masques dorés).
 
 **Tests (dossier `tests/`)** — lancer un serveur local dans le dossier du dépôt : `python3 -m http.server 8766`, puis :
 - `python3 tests/solo_ui.py` : partie solo complète + simulation dans l'onglet Statistiques (Playwright).
